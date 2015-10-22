@@ -7,7 +7,7 @@ This page is a work in progress.
 Gets the full JSON response, useful for getting multiple pieces of data in a single request.
 
 #### Arguments
-* ip (String) — The IP to get data for.
+* `ip` (`String`) The IP to get data for.
 
 #### Return
-* (JSON) — A parsed JSON object containing the response.
+* `JSON` A parsed JSON object containing the response.
