@@ -1,7 +1,5 @@
 This is the main module containing all of the methods for you geolocating needs.
 
-This page is a work in progress. 
-
 ## Methods
 ### <a name="get_full_response"></a>get_full_response
 Gets the full JSON response, useful for getting multiple pieces of data in a single request.
