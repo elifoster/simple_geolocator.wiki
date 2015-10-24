@@ -16,7 +16,7 @@ Gets the full JSON response, useful for getting multiple pieces of data in a sin
 Gets whether the request failed or not.
 
 #### Arguments
-* `response` (`String`) The response body (gotten by [get_full_response](#get_full_response) to check.
+* `response` (`String`) The response body (gotten by [get_full_response](#get_full_response)) to check.
 
 #### Return
 * `Boolean` True if successful, false if errored.
