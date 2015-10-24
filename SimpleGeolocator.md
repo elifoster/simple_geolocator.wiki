@@ -27,6 +27,7 @@ See [get_full_response](#get_full_response)
 
 #### Return
 * `Hash` A hash containing data formatted as `{ :name => 'United States', :code => 'US' }`
+* `String` A string containing the error message.
 
 ### region
 Gets the region data for the IP. For many countries, this is equivalent to a state.
@@ -35,7 +36,8 @@ Gets the region data for the IP. For many countries, this is equivalent to a sta
 See [get_full_response](#get_full_response)
 
 #### Return
-A hash containing data formatted as `{ :name => 'Oregon', :code => 'OR' }`
+* `Hash` A hash containing data formatted as `{ :name => 'Oregon', :code => 'OR' }`
+* `String` A string containing the error message.
 
 ### city
 Gets the city name for the IP.
@@ -45,6 +47,7 @@ See [get_full_response](#get_full_response)
 
 #### Return
 * `String` The name of the city that the IP is located in.
+* `String` A string containing the error message.
 
 ### zip
 Gets the zip code for the IP.
@@ -54,6 +57,7 @@ See [get_full_response](#get_full_response)
 
 #### Return
 * `Int` The zip code that the IP is located in.
+* `String` A string containing the error message.
 
 ### ll
 Gets the latitude and longitude for the IP. `ll` stands for `latitude, longitude`, in case you could not figure that out.
@@ -63,6 +67,7 @@ See [get_full_response](#get_full_response)
 
 #### Return
 * `Array` Array of `Float`s, formatted as `[lat, lon]`
+* `String` A string containing the error message.
 
 ### timezone
 Gets the timezone that the IP's location is in.
@@ -72,6 +77,7 @@ See [get_full_response](#get_full_response)
 
 #### Return
 * `String` The timezone (UTC, PST, etc.) that the IP is in.
+* `String` A string containing the error message.
 
 ### isp_name
 Gets the name of the IP's Internet Service Provider.
@@ -81,6 +87,7 @@ See [get_full_response](#get_full_response)
 
 #### Return
 * `String` The ISP name, such as `Comcast Cable`.
+* `String` A string containing the error message.
 
 ### organization_name
 Gets the name of the IP's organization. For most people, this is identical to their ISP name.
@@ -90,9 +97,20 @@ See [get_full_response](#get_full_response)
 
 #### Return
 * `String` The organization name, such as `Google`.
+* `String` A string containing the error message.
+
+### get_error_description
+Gets the according description for the semi-ambiguous error returned by the API.
+
+#### Arguments
+* `error` (`String`) The error message returned by [error](#error)
+
+#### Return
+* `String` The error description.
+* `Nil` If you provided an invalid error message.
 
 ## Private methods
-### error
+### <a name="error"></a>error
 Gets the error message from a response.
 
 #### Arguments
@@ -100,4 +118,4 @@ See [request_successful?](#request_successful?)
 
 #### Return
 * `String` The error message.
-* `Nil` Nil if there was no error message to begin with.
+* `Nil` If there was no error message to begin with.
