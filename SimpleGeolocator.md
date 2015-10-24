@@ -99,6 +99,16 @@ See [get_full_response](#get_full_response)
 * `String` The organization name, such as `Google`.
 * `String` A string containing the error message.
 
+### connection
+Gets attributes about the IP's connection. In other words, whether they are on a proxy connection, and whether they are on mobile.
+
+#### Arguments
+See [get_full_response](#get_full_response)
+
+#### Return
+* `Hash` A hash of data formatted as `{ :mobile => false, :proxy => false }`
+* `String` A string containing the error message.
+
 ### get_error_description
 Gets the according description for the semi-ambiguous error returned by the API.
 
